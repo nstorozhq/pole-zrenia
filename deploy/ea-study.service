@@ -1,0 +1,20 @@
+[Unit]
+Description=EA visual perception experiments
+After=network.target
+
+[Service]
+User=ea-study
+Group=ea-study
+StateDirectory=ea-study
+StateDirectoryMode=0700
+WorkingDirectory=/opt/ea-study
+ExecStart=/usr/bin/python3 -B /opt/ea-study/api.py
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

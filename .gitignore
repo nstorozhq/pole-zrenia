@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+*.sqlite*
+*.db
+*.csv
+dist/
+__pycache__/
